@@ -1,0 +1,20 @@
+package com.example.arogyanidhi
+
+import android.os.Bundle
+import android.widget.TextView
+import androidx.appcompat.app.AppCompatActivity
+
+class ResultActivity : AppCompatActivity() {
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+
+        setContentView(R.layout.activity_result)
+
+        val tvResult = findViewById<TextView>(R.id.tvResult)
+
+        val scheme = intent.getStringExtra("scheme")
+
+        tvResult.text = "Eligible Scheme: $scheme"
+    }
+}
